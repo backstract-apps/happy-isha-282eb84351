@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: happy-isha-282eb84351-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: happy-isha-282eb84351
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
